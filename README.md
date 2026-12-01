@@ -3,24 +3,6 @@
 Backend de la tienda de ropa **ColliClothes**, desarrollado para la **Evaluación Parcial 3 de DSY1104** (Duoc UC).
 Está construido como **microservicios REST** con Spring Boot, cada uno con su propia base de datos, y se consume desde el frontend (Next.js) mediante `fetch`/`axios`.
 
-## Tabla de contenidos
-
-1. [Arquitectura](#arquitectura)
-2. [Tecnologías](#tecnologías)
-3. [Estructura del repositorio](#estructura-del-repositorio)
-4. [Requisitos y puesta en marcha](#requisitos-y-puesta-en-marcha)
-5. [Variables de entorno](#variables-de-entorno)
-6. [Autenticación y roles](#autenticación-y-roles)
-7. [Endpoints](#endpoints)
-8. [Reglas de negocio](#reglas-de-negocio)
-9. [Pruebas](#pruebas)
-10. [Documentación Swagger](#documentación-swagger)
-11. [Integración con el frontend](#integración-con-el-frontend)
-12. [Flujo de trabajo en Git](#flujo-de-trabajo-en-git)
-13. [Equipo](#equipo)
-
----
-
 ## Arquitectura
 
 ```
