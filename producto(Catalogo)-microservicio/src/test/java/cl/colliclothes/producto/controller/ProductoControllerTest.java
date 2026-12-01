@@ -68,7 +68,9 @@ class ProductoControllerTest {
         mvc.perform(get("/api/v1/productos"))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$[0].nombre").value("Polera Test"))
-                .andExpect(jsonPath("$[0].categoriaNombre").value("Poleras"));
+                .andExpect(jsonPath("$[0].categoriaNombre").value("Poleras"))
+                .andDo(org.springframework.test.web.servlet.result.MockMvcResultHandlers.print())
+                .andExpect(status().isOk());
     }
 
     @Test
